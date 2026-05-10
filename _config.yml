@@ -1,0 +1,14 @@
+# Jekyll config for GitHub Pages — minimal, clean, no
+# tracking. Pages auto-builds with the `minima` theme by
+# default, which is fine for a one-page policy site. Bump
+# the title and remove the social links from `minima` so it
+# doesn't try to embed Twitter / GitHub icons.
+title: Lumen
+description: >-
+  Privacy policy and other public-facing pages for Lumen,
+  a beautiful ad-free currency converter.
+theme: minima
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md
